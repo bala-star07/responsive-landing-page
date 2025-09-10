@@ -1,0 +1,120 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e293b;
+  padding: 1rem 2rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #f8fafc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: radial-gradient(circle, #3b82f6, #9333ea);
+  color: white;
+}
+
+button {
+  background-color: #f8fafc;
+  color: #3b82f6;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  margin-top: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #60a5fa;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.features-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.feature-box {
+  background: #334155;
+  padding: 1.2rem;
+  margin: 1rem;
+  border-radius: 8px;
+  width: 28%;
+  text-align: center;
+  box-shadow: 0 0 10px #9333ea;
+}
+
+.price-list {
+  list-style: none;
+  text-align: center;
+  padding: 2rem;
+}
+
+.price-list li {
+  background: #1e293b;
+  margin: 0.5rem auto;
+  padding: 0.75rem;
+  width: 50%;
+  border-radius: 6px;
+  box-shadow: 0 0 8px #38bdf8;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+@media (max-width: 768px) {
+  .features-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-box {
+    width: 80%;
+  }
+
+  .price-list li {
+    width: 80%;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
